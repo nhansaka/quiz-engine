@@ -1,34 +1,108 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quiz Engine</title>
     <link rel="stylesheet" href="style.css">
-  </head>
-
-  <body>
-    <main class="main">
-      <header class="header">
-        <a href="#" class="logo">Quiz Engine</a>
+</head>
+<body>
+    <header class="header">
+        <a href="index.html" class="logo">Quiz Engine</a>
 
         <nav class="navbar">
-          <a href="#">Home</a>
-          <a href="#">Quizzes</a>
-          <a href="#">Results</a>
-          <a href="#">About</a>
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="#features">Features</a>
+            <a href="#steps">How It Works</a>
         </nav>
-      </header>
+    </header>
 
-      <section class="home">
-        <div class="home-content">
-          <h1>Welcome to the Quiz Engine</h1>
-          <p>Test your knowledge with our interactive quizzes!</p>
-          <button class="btn">Get Started</button>
-        </div>
-      </section>
-      
+    <main class="main">
+        <!-- Hero -->
+        <section class="home">
+            <div class="home-content">
+                <span class="badge">Welcome to Quiz Engine</span>
+                <h1>Test Your Knowledge</h1>
+                <p>Answer multiple-choice questions, see instant feedback and track your score as you go.</p>
+                <!-- Needs JavaScript to start the quiz -->
+                <button type="button" class="btn" id="startBtn">Start Quiz</button>
+            </div>
+        </section>
 
+        <!-- Features -->
+        <section class="section" id="features">
+            <h2>Features</h2>
+            <div class="cards">
+                <article class="card">
+                    <h3>Instant Feedback</h3>
+                    <p>Know right away whether your choice was correct.</p>
+                    <span class="tag tag-success">&#10003; Correct</span>
+                    <span class="tag tag-error">&#10007; Wrong</span>
+                </article>
+
+                <article class="card">
+                    <h3>Score Tracking</h3>
+                    <p>Follow your score from the first question to the last.</p>
+                </article>
+
+                <article class="card">
+                    <h3>Any Device</h3>
+                    <p>Practise comfortably on a phone, tablet or computer.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- How It Works -->
+        <section class="section" id="steps">
+            <h2>How It Works</h2>
+            <ol class="cards steps">
+                <li class="card">
+                    <h3>Start</h3>
+                    <p>Press the Start Quiz button.</p>
+                </li>
+                <li class="card">
+                    <h3>Answer</h3>
+                    <p>Pick one option for each question.</p>
+                </li>
+                <li class="card">
+                    <h3>Review</h3>
+                    <p>Check your final score and try again.</p>
+                </li>
+            </ol>
+        </section>
     </main>
-  </body>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <div class="footer-brand">
+                <a href="index.html" class="footer-logo">Quiz Engine</a>
+                <p class="footer-desc">Practise with multiple-choice quizzes, get instant feedback and follow your score.</p>
+            </div>
+
+            <div class="footer-links-group">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html" id="footerHome">Home</a></li>
+                    <li><a href="#" id="footerQuiz">Features</a></li>
+                    <li><a href="#">How It works</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-links-group">
+                <h4>Resources</h4>
+                <ul>
+                    <li><a href="#">Documentation</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Quiz Engine. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
 </html>
